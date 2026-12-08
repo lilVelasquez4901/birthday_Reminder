@@ -1,0 +1,25 @@
+@import './base.css'; 
+/*Borrows whats shared in base.css, the rest adds to it, Vite will bundle all CSS imports into one at build time*/
+
+.person {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.person h4,
+.person p{
+    margin: 0
+}
+
+.avatar {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e0f2f8;
+    color: #087ea4;
+    font-weight: bold;
+}
