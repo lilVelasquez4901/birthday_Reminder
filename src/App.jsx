@@ -1,11 +1,18 @@
 import { useState } from 'react';
 import data from './data.js';
 import List from './components/List.jsx';
-
+import Clock from './components/Clock.jsx'
+import RestAPIFetch from './components/RestAPIFetch.jsx';
 function App() {
   const [people, setPeople] = useState(data); //State starts as the full array from data.js
-
   return (
+    <>
+    <div>
+      <Clock></Clock>
+    </div>
+    <div>
+      <RestAPIFetch></RestAPIFetch>
+    </div>
     <main className="container">
       { <h3>{people.length} birthdays today</h3> /*heading is derived from state with people.length*/}
       <List people={people} />
@@ -15,6 +22,8 @@ function App() {
         <button onClick={() => setPeople(data)}>Refresh</button>
       )}
       </main>
+    </>
+
   );
 }
 
